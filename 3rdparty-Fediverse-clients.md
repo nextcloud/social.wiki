@@ -12,7 +12,7 @@ A descent number of clients for Mastodon and other Fediverse network are availab
 | Hyperspace | :negative_squared_cross_mark: 
 | Whalebird |  :negative_squared_cross_mark:
 | Mast (Mac) |
-| TheDesk |
+| TheDesk | :heavy_check_mark: | :negative_squared_cross_mark: 
 | Tootle (Linux) | :negative_squared_cross_mark:
 | Mastonaut (Mac) |
 ||
