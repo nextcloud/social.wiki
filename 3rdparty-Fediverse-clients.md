@@ -10,18 +10,18 @@ A descent number of clients for Mastodon and other Fediverse network are availab
 ||
 | **Desktop** |
 | Hyperspace | :negative_squared_cross_mark: 
-| Whalebird |
+| Whalebird |  :negative_squared_cross_mark:
 | Mast (Mac) |
 | TheDesk |
-| Tootle (Linux) |     :negative_squared_cross_mark: |
+| Tootle (Linux) | :negative_squared_cross_mark:
 | Mastonaut (Mac) |
 ||
 | **Android** |               |       |           |         |         |
 | Fedilab | :negative_squared_cross_mark: |
-| Mammut | :heavy_check_mark: |
+| Mammut | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: 
 | Subway Tooter | :negative_squared_cross_mark: |
 | Tusky | :negative_squared_cross_mark: |
-| Twidere | :heavy_check_mark: |
+| Twidere | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 ||
 | **iOS** |
 | Toot! |
