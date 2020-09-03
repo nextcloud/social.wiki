@@ -10,13 +10,14 @@ A descent number of clients for Mastodon and other Fediverse network are availab
 ||
 | **Desktop** |
 | Hyperspace | :negative_squared_cross_mark: 
-| Whalebird |  :negative_squared_cross_mark:
 | Mast (Mac) |
+| Mastonaut (Mac) |
 | TheDesk | :heavy_check_mark: | :negative_squared_cross_mark: 
 | Tootle (Linux) | :negative_squared_cross_mark:
-| Mastonaut (Mac) |
+| Whalebird |  :negative_squared_cross_mark:
 ||
 | **Android** |               |       |           |         |         |
+| AndStatus | :negative_squared_cross_mark: |
 | Avalanche | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: 
 | Fedilab | :negative_squared_cross_mark: |
 | Mammut | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: 
@@ -25,20 +26,21 @@ A descent number of clients for Mastodon and other Fediverse network are availab
 | Twidere | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 ||
 | **iOS** |
-| Toot! |
-| Mast |
 | Amaroq |
 | iMast |
+| Mast |
 | Mercury |
+| Toot! |
 ||
 | **Web** |
-| Pinafore | :heavy_check_mark: | :negative_squared_cross_mark: 
-| Halcyon | :negative_squared_cross_mark: 
 | Cuckoo+ | :negative_squared_cross_mark: 
+| Halcyon | :negative_squared_cross_mark: 
+| Pinafore | :heavy_check_mark: | :negative_squared_cross_mark: 
 ||
 | **SailfishOS** |
 | Tooter |
 
+_This list is not complete and only report which apps have been tested with Nextcloud Social._
 
 ### Configuration
 
