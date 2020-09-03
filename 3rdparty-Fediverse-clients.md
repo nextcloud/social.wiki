@@ -5,7 +5,7 @@
 A descent number of clients for Mastodon and other Fediverse network are available on almost all devices/OS. This is a list of tested one.
 
 
-|         | Configuration | Authentication | Timelines | Posting | Account |
+|         | Config | Auth | Timeline | Posting | Account |
 |---------|---------------|-------|-----------|---------|---------|
 ||
 | **Desktop** |
