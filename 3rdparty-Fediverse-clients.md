@@ -31,9 +31,9 @@ A descent number of clients for Mastodon and other Fediverse network are availab
 | Mercury |
 ||
 | **Web** |
-| Pinafore |
-| Halcyon |
-| Cuckoo+ |
+| Pinafore | :heavy_check_mark: | :negative_squared_cross_mark: 
+| Halcyon | :negative_squared_cross_mark: 
+| Cuckoo+ | :negative_squared_cross_mark: 
 ||
 | **SailfishOS** |
 | Tooter |
