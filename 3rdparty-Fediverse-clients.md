@@ -17,6 +17,7 @@ A descent number of clients for Mastodon and other Fediverse network are availab
 | Mastonaut (Mac) |
 ||
 | **Android** |               |       |           |         |         |
+| Avalanche | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: 
 | Fedilab | :negative_squared_cross_mark: |
 | Mammut | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: 
 | Subway Tooter | :negative_squared_cross_mark: |
