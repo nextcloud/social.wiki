@@ -55,7 +55,64 @@ result will be:
 >    ```
 
 
-### Navigating the API
+### Testing the API
 
-The `access_token` will be needed to request the API:
+- A first request to check the app:
 
+```
+curl https://your.nextcloud.com/index.php/apps/social/api/v1/apps/verify_credentials \
+  -H "Authorization: Bearer 7UnD7f1fbMUUGqRalX0cTSW5H-Ion40_at560DsvG1w"
+```
+
+should returns
+
+>    ```
+>{
+>      "name": "curl",
+>      "website": "https://test.example.net"
+>}
+>    ```
+
+
+- Check the account:
+
+```
+curl https://your.nextcloud.com/index.php/apps/social/api/v1/accounts/verify_credentials \
+  -H "Authorization: Bearer 7UnD7f1fbMUUGqRalX0cTSW5H-Ion40_at560DsvG1w"
+```
+
+should returns
+
+>    ```
+>{
+>      "id": "42",
+>      "username": "cult",
+>      "acct": "cult",
+>      "display_name": "cult",
+>      "locked": false,
+>      "bot": false,
+>      "discoverable": false,
+>      "group": false,
+>      "created_at": "2020-09-15T13:45:07.000Z",
+>      "note": "",
+>      "url": "https://your.nextcloud.com/index.php/apps/social/@cult",
+>      "avatar": "https://your.nextcloud.com/index.php/documents/avatar/a7ad599c-499a-4680-9f01-e7f57fbea631",
+>      "avatar_static": "https://your.nextcloud.com/index.php/documents/avatar/a7ad599c-499a-4680-9f01-e7f57fbea631",
+>      "header": "https://your.nextcloud.com/index.php/documents/avatar/a7ad599c-499a-4680-9f01-e7f57fbea631",
+>      "header_static": "https://your.nextcloud.com/index.php/documents/avatar/a7ad599c-499a-4680-9f01-e7f57fbea631",
+>      "followers_count": 2,
+>      "following_count": 0,
+>      "statuses_count": 12,
+>      "last_status_at": "2020-09-15",
+>      "source": {
+>        "privacy": "public",
+>        "sensitive": false,
+>        "language": "en",
+>        "note": "",
+>        "fields": [],
+>        "follow_requests_count": 0
+>      },
+>      "emojis": [],
+>      "fields": []
+>}
+>    ```
